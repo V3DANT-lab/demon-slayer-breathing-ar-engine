@@ -20,6 +20,21 @@
 
 ---
 
+## 🎬 Demo Video
+
+A live run on a real webcam — switch between **Water**, **Flame**, **Thunder**, and **Sun** Breathing with your hand signs and watch each element render in real time, with the HUD showing tracking state, active sign, intensity, and density.
+
+<div align="center">
+  <video src="demon-slayer-demo.mp4" controls muted loop playsinline width="760">
+    Your browser does not support embedded video.
+    <a href="assets/demon-slayer-demo.mp4">Download the demo video</a>.
+  </video>
+  <p><i>Live webcam capture · gesture-based style switching · running on a low-end Linux laptop</i></p>
+  <p><a href="assets/demon-slayer-demo.mp4">▶ Open the video directly</a></p>
+</div>
+
+---
+
 ## 📺 Visual Preview
 
 No pre-rendered videos — every frame is generated live from your webcam. Press `s` to capture a screenshot to `recordings/`, or run the headless demo without a camera:
@@ -107,6 +122,8 @@ demon_slayer_breathing_ar_engine/
 ├── requirements.txt     # Python dependencies
 ├── README.md            # This file
 ├── .gitignore
+├── assets/
+│   └── demon-slayer-demo.mp4   # Demo video shown at the top of this README
 ├── scripts/             # Helper scripts
 └── demon_slayer_ar/
     ├── __init__.py
